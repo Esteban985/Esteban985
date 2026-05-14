@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👨‍💻 Esteban Mente
 
-<!--
-**Esteban985/Esteban985** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Hola! Soy **Esteban**, un apasionado por la programación y el desarrollo web.  
+Actualmente soy estudiante de la academia **MangoChango Academy**, donde sigo fortaleciendo mis conocimientos en tecnologías modernas y lógica de programación.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Aprendiendo desarrollo web y programación paso a paso.
+- 🌱 Actualmente practicando HTML, CSS, JavaScript y Git/GitHub.
+- 🧠 Interesado en mejorar mi lógica de programación y crear proyectos reales.
+- 🤝 Me gusta trabajar en equipo y aprender nuevas tecnologías.
+- 🎯 Mi meta es convertirme en un desarrollador profesional y crear aplicaciones útiles.
+
+## 🛠️ Tecnologías que estoy aprendiendo
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+## 📚 Actualmente
+
+Estoy creando proyectos para mejorar mis habilidades y subirlos a GitHub mientras continúo aprendiendo nuevas herramientas y buenas prácticas de desarrollo.
+
+---
+
+⭐ *“La práctica constante convierte la lógica en habilidad.”*
